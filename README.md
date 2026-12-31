@@ -4,7 +4,7 @@
 
 ### *Empowering Sustainable Campus Communities*
 
-[![Live Demo](https://img.shields.io/badge/🌐_Live-ecolocate.vercel.app-00C851?style=for-the-badge)](https://ecolocate.vercel.app)
+[![Live Demo](https://img.shields.io/badge/🌐_Live-college-locate.vercel.app-00C851?style=for-the-badge)](https://college-locate.vercel.app/)
 [![MERN Stack](https://img.shields.io/badge/Stack-MERN-4DB33D?style=for-the-badge&logo=mongodb)](https://www.mongodb.com/mern-stack)
 [![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 [![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](LICENSE)
